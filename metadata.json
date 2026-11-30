@@ -1,0 +1,6 @@
+{
+  "name": "PT. ABC Isometric Factory Builder",
+  "description": "Virtual 3D Isometric Factory Builder & Auditing Practicum Simulation for PT. ABC Furniture Manufacturing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
